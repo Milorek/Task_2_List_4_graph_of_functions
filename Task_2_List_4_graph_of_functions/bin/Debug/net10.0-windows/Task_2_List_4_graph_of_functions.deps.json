@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Task_2_List_4_graph_of_functions/1.0.0": {
+        "runtime": {
+          "Task_2_List_4_graph_of_functions.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Task_2_List_4_graph_of_functions/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
