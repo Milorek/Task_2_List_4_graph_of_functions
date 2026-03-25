@@ -12,3 +12,13 @@ C:\Users\kamil\RiderProjects\Task_2_List_4_graph_of_functions\Task_2_List_4_grap
 C:\Users\kamil\RiderProjects\Task_2_List_4_graph_of_functions\Task_2_List_4_graph_of_functions\obj\Debug\net10.0-windows\Task_2_List_4_graph_of_functions.pdb
 C:\Users\kamil\RiderProjects\Task_2_List_4_graph_of_functions\Task_2_List_4_graph_of_functions\obj\Debug\net10.0-windows\Task_2_List_4_graph_of_functions.genruntimeconfig.cache
 C:\Users\kamil\RiderProjects\Task_2_List_4_graph_of_functions\Task_2_List_4_graph_of_functions\obj\Debug\net10.0-windows\ref\Task_2_List_4_graph_of_functions.dll
+C:\Users\kamil\RiderProjects\Task_2_List_4_graph_of_functions\Task_2_List_4_graph_of_functions\obj\Debug\net10.0-windows\Task_2_List_4_graph_of_functions.csproj.AssemblyReference.cache
+C:\Users\kamil\RiderProjects\Task_2_List_4_graph_of_functions\Task_2_List_4_graph_of_functions\obj\Debug\net10.0-windows\Task_2_List_4_graph_of_functions.sourcelink.json
+C:\Users\kamil\RiderProjects\Task_2_List_4_graph_of_functions\Task_2_List_4_graph_of_functions\bin\Debug\net10.0-windows\System.Windows.Forms.DataVisualization.dll
+C:\Users\kamil\RiderProjects\Task_2_List_4_graph_of_functions\Task_2_List_4_graph_of_functions\obj\Debug\net10.0-windows\Task_2_L.AAB00496.Up2Date
+C:\Users\kamil\RiderProjects\Task_2_List_4_graph_of_functions\Task_2_List_4_graph_of_functions\bin\Debug\net10.0-windows\System.Data.SqlClient.dll
+C:\Users\kamil\RiderProjects\Task_2_List_4_graph_of_functions\Task_2_List_4_graph_of_functions\bin\Debug\net10.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\kamil\RiderProjects\Task_2_List_4_graph_of_functions\Task_2_List_4_graph_of_functions\bin\Debug\net10.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\kamil\RiderProjects\Task_2_List_4_graph_of_functions\Task_2_List_4_graph_of_functions\bin\Debug\net10.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\kamil\RiderProjects\Task_2_List_4_graph_of_functions\Task_2_List_4_graph_of_functions\bin\Debug\net10.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\kamil\RiderProjects\Task_2_List_4_graph_of_functions\Task_2_List_4_graph_of_functions\bin\Debug\net10.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll

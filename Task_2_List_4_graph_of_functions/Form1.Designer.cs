@@ -34,16 +34,18 @@ partial class Form1
         System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
         tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
         panel1 = new System.Windows.Forms.Panel();
-        label1 = new System.Windows.Forms.Label();
-        label2 = new System.Windows.Forms.Label();
-        textBox1 = new System.Windows.Forms.TextBox();
-        textBox2 = new System.Windows.Forms.TextBox();
-        radioButton1 = new System.Windows.Forms.RadioButton();
+        numericUpDown2 = new System.Windows.Forms.NumericUpDown();
+        numericUpDown1 = new System.Windows.Forms.NumericUpDown();
         radioButton2 = new System.Windows.Forms.RadioButton();
+        radioButton1 = new System.Windows.Forms.RadioButton();
+        label2 = new System.Windows.Forms.Label();
+        label1 = new System.Windows.Forms.Label();
         chart1 = new System.Windows.Forms.DataVisualization.Charting.Chart();
         listBox1 = new System.Windows.Forms.ListBox();
         tableLayoutPanel1.SuspendLayout();
         panel1.SuspendLayout();
+        ((System.ComponentModel.ISupportInitialize)numericUpDown2).BeginInit();
+        ((System.ComponentModel.ISupportInitialize)numericUpDown1).BeginInit();
         ((System.ComponentModel.ISupportInitialize)chart1).BeginInit();
         SuspendLayout();
         // 
@@ -66,10 +68,10 @@ partial class Form1
         // 
         // panel1
         // 
+        panel1.Controls.Add(numericUpDown2);
+        panel1.Controls.Add(numericUpDown1);
         panel1.Controls.Add(radioButton2);
         panel1.Controls.Add(radioButton1);
-        panel1.Controls.Add(textBox2);
-        panel1.Controls.Add(textBox1);
         panel1.Controls.Add(label2);
         panel1.Controls.Add(label1);
         panel1.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -78,13 +80,49 @@ partial class Form1
         panel1.Size = new System.Drawing.Size(626, 39);
         panel1.TabIndex = 0;
         // 
-        // label1
+        // numericUpDown2
         // 
-        label1.Location = new System.Drawing.Point(26, 10);
-        label1.Name = "label1";
-        label1.Size = new System.Drawing.Size(14, 23);
-        label1.TabIndex = 0;
-        label1.Text = "a";
+        numericUpDown2.DecimalPlaces = 2;
+        numericUpDown2.Location = new System.Drawing.Point(189, 5);
+        numericUpDown2.Maximum = new decimal(new int[] { 200, 0, 0, 0 });
+        numericUpDown2.Minimum = new decimal(new int[] { 200, 0, 0, -2147483648 });
+        numericUpDown2.Name = "numericUpDown2";
+        numericUpDown2.Size = new System.Drawing.Size(72, 23);
+        numericUpDown2.TabIndex = 9;
+        numericUpDown2.ValueChanged += numericUpDown2_ValueChanged;
+        // 
+        // numericUpDown1
+        // 
+        numericUpDown1.DecimalPlaces = 2;
+        numericUpDown1.Location = new System.Drawing.Point(46, 5);
+        numericUpDown1.Maximum = new decimal(new int[] { 200, 0, 0, 0 });
+        numericUpDown1.Minimum = new decimal(new int[] { 200, 0, 0, -2147483648 });
+        numericUpDown1.Name = "numericUpDown1";
+        numericUpDown1.Size = new System.Drawing.Size(72, 23);
+        numericUpDown1.TabIndex = 8;
+        numericUpDown1.ValueChanged += numericUpDown1_ValueChanged;
+        // 
+        // radioButton2
+        // 
+        radioButton2.Location = new System.Drawing.Point(467, 6);
+        radioButton2.Name = "radioButton2";
+        radioButton2.Size = new System.Drawing.Size(104, 24);
+        radioButton2.TabIndex = 7;
+        radioButton2.Text = "y=a*x+b ";
+        radioButton2.UseVisualStyleBackColor = true;
+        radioButton2.CheckedChanged += radioButton2_CheckedChanged;
+        // 
+        // radioButton1
+        // 
+        radioButton1.Checked = true;
+        radioButton1.Location = new System.Drawing.Point(357, 6);
+        radioButton1.Name = "radioButton1";
+        radioButton1.Size = new System.Drawing.Size(104, 24);
+        radioButton1.TabIndex = 6;
+        radioButton1.TabStop = true;
+        radioButton1.Text = "y=a*x^2 ";
+        radioButton1.UseVisualStyleBackColor = true;
+        radioButton1.CheckedChanged += radioButton1_CheckedChanged;
         // 
         // label2
         // 
@@ -94,39 +132,13 @@ partial class Form1
         label2.TabIndex = 1;
         label2.Text = "b";
         // 
-        // textBox1
+        // label1
         // 
-        textBox1.Location = new System.Drawing.Point(46, 7);
-        textBox1.Name = "textBox1";
-        textBox1.Size = new System.Drawing.Size(100, 23);
-        textBox1.TabIndex = 4;
-        // 
-        // textBox2
-        // 
-        textBox2.Location = new System.Drawing.Point(189, 7);
-        textBox2.Name = "textBox2";
-        textBox2.Size = new System.Drawing.Size(100, 23);
-        textBox2.TabIndex = 5;
-        // 
-        // radioButton1
-        // 
-        radioButton1.Location = new System.Drawing.Point(357, 6);
-        radioButton1.Name = "radioButton1";
-        radioButton1.Size = new System.Drawing.Size(104, 24);
-        radioButton1.TabIndex = 6;
-        radioButton1.TabStop = true;
-        radioButton1.Text = "y=a*x^2 ";
-        radioButton1.UseVisualStyleBackColor = true;
-        // 
-        // radioButton2
-        // 
-        radioButton2.Location = new System.Drawing.Point(467, 6);
-        radioButton2.Name = "radioButton2";
-        radioButton2.Size = new System.Drawing.Size(104, 24);
-        radioButton2.TabIndex = 7;
-        radioButton2.TabStop = true;
-        radioButton2.Text = "y=a*x+b ";
-        radioButton2.UseVisualStyleBackColor = true;
+        label1.Location = new System.Drawing.Point(26, 10);
+        label1.Name = "label1";
+        label1.Size = new System.Drawing.Size(14, 23);
+        label1.TabIndex = 0;
+        label1.Text = "a";
         // 
         // chart1
         // 
@@ -163,10 +175,14 @@ partial class Form1
         Text = "Form1";
         tableLayoutPanel1.ResumeLayout(false);
         panel1.ResumeLayout(false);
-        panel1.PerformLayout();
+        ((System.ComponentModel.ISupportInitialize)numericUpDown2).EndInit();
+        ((System.ComponentModel.ISupportInitialize)numericUpDown1).EndInit();
         ((System.ComponentModel.ISupportInitialize)chart1).EndInit();
         ResumeLayout(false);
     }
+
+    private System.Windows.Forms.NumericUpDown numericUpDown1;
+    private System.Windows.Forms.NumericUpDown numericUpDown2;
 
     private System.Windows.Forms.ListBox listBox1;
 
@@ -174,8 +190,6 @@ partial class Form1
 
     private System.Windows.Forms.Label label1;
     private System.Windows.Forms.Label label2;
-    private System.Windows.Forms.TextBox textBox1;
-    private System.Windows.Forms.TextBox textBox2;
     private System.Windows.Forms.RadioButton radioButton1;
     private System.Windows.Forms.RadioButton radioButton2;
 
