@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Task_2_List_4_graph_of_functions")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fdda10ff95e6d5b45aff2b71ee5e58426f87ac40")]
 [assembly: System.Reflection.AssemblyProductAttribute("Task_2_List_4_graph_of_functions")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Task_2_List_4_graph_of_functions")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
