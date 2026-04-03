@@ -24,4 +24,6 @@ Prosty program, który przy użyciu Windows Forms pobiera od gracza a oraz b, i 
 
 ## 🚀 Uruchomienie lokalne
 Projekt nie wymaga żadnych zewnętrznych zależności. Wystarczy sklonować repozytorium i uruchomić w dowolnym IDE obsługującym .NET (Visual Studio / Rider).
-❌ UWAGA Projekt nie zawiera wygenerowanych plików binarnych (folderów bin/obj). Przed uruchomieniem skompiluj projekt.
+
+❌ UWAGA Projekt nie zawiera wygenerowanych plików binarnych (folderów bin/obj). 
+Przed uruchomieniem skompiluj projekt.
